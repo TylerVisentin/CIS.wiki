@@ -1,2 +1,0 @@
-# Cyber Security 
-!(https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.kaspersky.com%2Fresource-center%2Fdefinitions%2Fwhat-is-cyber-security&psig=AOvVaw2fDH9Lfy_vd-OXoWZ865sK&ust=1600301096335000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCLDFhOSw7OsCFQAAAAAdAA
