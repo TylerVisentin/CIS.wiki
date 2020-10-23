@@ -17,7 +17,7 @@ Many modern OS have different users that run programs at what seems to be runnin
 
 * Each task consumes system memory aka (RAM)
 * The Operating System must update internal information frequently whenever the system switches execution context from one app to another. 
-
+![1](https://github.com/TylerVisentin/CIS/blob/master/Documentation.v2/Hyper-threaded_CPU.png)
 ## Problem statement 
 
 The reason multithreading was initiated was to execute multiple components of a program or app at the same exact time this makes things a lot quicker and easier. The parts that handle this are threads that are still available within this process. This has enabled the CPU to reach its maximum optimization.
